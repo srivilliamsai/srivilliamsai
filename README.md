@@ -40,13 +40,14 @@ Browse collections · Preview wallpapers · Save favorites
 
 ## Open-source contributions
 
-**9 merged pull requests across 4 external open-source projects**
+**11 merged pull requests across 5 external open-source projects**
 
-I contribute to open-source projects by fixing bugs, improving performance, adding tests, and building useful tools.
+My contributions include bug fixes, performance improvements, automated tests, documentation corrections, and developer tools.
 
-| Project | PRs | Contributions |
+| Project | Merged PRs | Contributions |
 |---|:---:|---|
-| AWS Durable Execution SDK for Python | 1 | [Typing overloads for both decorator forms · #935](https://github.com/aws/aws-durable-execution-sdk-python/pull/935) |
+| Apple Swift Service Context | 1 | [Correct deprecated type documentation · #109](https://github.com/apple/swift-service-context/pull/109) |
+| AWS Durable Execution SDK for Python | 2 | [Decorator typing overloads · #935](https://github.com/aws/aws-durable-execution-sdk-python/pull/935) · [CI test discovery and regression coverage · #979](https://github.com/aws/aws-durable-execution-sdk-python/pull/979) |
 | Hanzo ML | 2 | [CUDA tensor size protection · #31](https://github.com/hanzoai/ml/pull/31) · [Zero-copy CPU tensor serialization · #34](https://github.com/hanzoai/ml/pull/34) |
 | Jenkins AI Chatbot Plugin | 1 | [Unit tests for build failure analysis · #532](https://github.com/jenkinsci/resources-ai-chatbot-plugin/pull/532) |
 | Workday Developer Program | 5 | [PTO policy agent skill · #5](https://github.com/Workday/WorkdayDeveloperProgram/pull/5) · [Milestone celebrations · #14](https://github.com/Workday/WorkdayDeveloperProgram/pull/14) · [Peer kudos Home Card · #16](https://github.com/Workday/WorkdayDeveloperProgram/pull/16) · [Developer agent skills · #17](https://github.com/Workday/WorkdayDeveloperProgram/pull/17) · [Workplace accessibility passport · #22](https://github.com/Workday/WorkdayDeveloperProgram/pull/22) |
